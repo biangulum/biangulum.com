@@ -33,7 +33,7 @@ Then open http://localhost:8000.
 
 ## Publishing on GitHub Pages
 
-1. Create a public repository `Biangulum/biangulum.com` and push this folder to `main`.
+1. Create a public repository `biangulum/biangulum.com` and push this folder to `main`.
 2. Repository **Settings → Pages**: Source **Deploy from a branch**, branch `main`, folder `/ (root)`.
 3. Account **Settings → Pages → Add a domain**: add `biangulum.com` and create the
    TXT record GitHub shows. This verifies the domain so no one else can use it on GitHub Pages.
